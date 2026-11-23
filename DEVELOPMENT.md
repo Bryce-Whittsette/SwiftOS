@@ -1,6 +1,6 @@
-# Swift UI
+# SwiftOS
 
-The product is **Swift UI**, with the space (formerly Indica OS, briefly Swift OS). "SwiftUI" without a space means Apple's framework. Upstream: https://github.com/Bryce-Whittsette/indica-os.
+The product is **SwiftOS**, formerly Indica OS. It is built with Apple's SwiftUI framework. Upstream: https://github.com/Bryce-Whittsette/SwiftOS.
 
 The Xcode project, scheme, source directory, bundle ID (`com.indicaos.prototype`), OAuth callback (`indicaos://oauth/spotify`), and persistence/Keychain keys still use `IndicaOS`. They are compatibility contracts: rename only with a migration and verification plan.
 

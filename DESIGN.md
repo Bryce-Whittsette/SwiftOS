@@ -10,7 +10,7 @@ A phone as a precise tool. Quiet surfaces, ruled lines and one signal color. Not
 
 ## Scope
 
-Instrument applies to Swift UI's own surfaces: the shell, launcher, Lock Screen, switcher, overlays, app bar and original apps. An app that reproduces an existing iOS app keeps that app's layout, density, navigation and controls (§6, §20). Don't reskin those into Instrument.
+Instrument applies to SwiftOS's own surfaces: the shell, launcher, Lock Screen, switcher, overlays, app bar and original apps. An app that reproduces an existing iOS app keeps that app's layout, density, navigation and controls (§6, §20). Don't reskin those into Instrument.
 
 ## Color
 

@@ -1,12 +1,12 @@
-# Swift UI — Master Product, Brand, Design, Engineering, and Release Brief
+# SwiftOS — Master Product, Brand, Design, Engineering, and Release Brief
 
-Act as my lead native SwiftUI engineer, product designer, interaction designer, and integration architect. Take ownership of turning **Swift UI**, formerly Indica OS and briefly described as Swift OS, into a coherent, distinctive, dependable iPhone experience.
+Act as my lead native SwiftUI engineer, product designer, interaction designer, and integration architect. Take ownership of turning **SwiftOS**, formerly Indica OS, into a coherent, distinctive, dependable iPhone experience.
 
 This is an existing application with real code, incomplete features, inconsistent design, and bugs. Inspect what exists, make explicit decisions, implement improvements, verify the running result, and deliver the finished release to GitHub. Treat this brief as the durable product direction for the work.
 
 ## 1. Decisions already made
 
-- The product name is **Swift UI**, including the space. **SwiftUI** refers to Apple's development framework. Do not reopen the naming decision.
+- The product name is **SwiftOS**. **SwiftUI** refers to Apple's development framework.
 - The implementation stays native SwiftUI. Use UIKit or other native frameworks when needed for a specific capability. Keep web technologies limited to appropriate embedded content or separately scoped portfolio work.
 - The first polished release targets iPhone, with a shareable portfolio demonstration. iPad and Mac are later adaptations unless existing support needs preservation.
 - This is a full branding overhaul: identity, interface, icons, motion, copy, onboarding, documentation, GitHub presentation, and how the project represents my work.
@@ -14,18 +14,18 @@ This is an existing application with real code, incomplete features, inconsisten
 - My goals are a useful product, an impressive portfolio, a design concept lab, and sustained, meaningful GitHub contributions.
 - Upon completion, update the existing GitHub repository and publish an appropriately versioned release with release notes, current screenshots, documentation, and evidence of verification.
 - Logo exploration follows this master brief. Develop and select a visual direction before treating any logo as final.
-- Match the reference iOS/app experience faithfully, including small interaction details; a vaguely iOS-inspired imitation is insufficient. The original Swift UI brand must coexist with accurate app behavior and layouts.
+- Match the reference iOS/app experience faithfully, including small interaction details; a vaguely iOS-inspired imitation is insufficient. The original SwiftOS brand must coexist with accurate app behavior and layouts.
 - Treat page scrubbing, accidental host-app exits, truthful device status, and iPhone 18 Pro safe-area/Dynamic Island behavior as named release requirements, with independent reevaluation after implementation milestones.
 
 Use these decisions as answers. Ask only about unresolved choices that materially change the result.
 
 ## 2. Starting context and source of truth
 
-The repository is https://github.com/Bryce-Whittsette/indica-os.
+The repository is https://github.com/Bryce-Whittsette/SwiftOS.
 
-The currently identified local checkout is /Users/brycewhittsette/Documents/Codex/2026-11-03/get-x20/outputs/SwiftOS. Verify its remote, branch, working changes, and current contents before relying on it. Reuse a suitable existing checkout rather than creating a competing copy without a reason.
+Before working in a local checkout, verify its remote, branch, and working changes.
 
-Historical project names, Xcode identifiers, and some copy still use Indica OS or Swift OS. The latest user decision, Swift UI, governs public branding. Read the repository's instructions, README, build workflow, and release checks; update stale project guidance as part of the overhaul.
+Use SwiftOS in public project materials. Historical project names and Xcode identifiers can still use earlier names. Read the repository's instructions, README, build workflow, and release checks; update stale project guidance as part of the overhaul.
 
 On November 3, 2026, Xcode 27.2 and an iOS 27.2 simulator runtime were verified on this Mac. Earlier documentation says Xcode was missing; recheck the current environment. The existing project targets iOS 17 and has availability-guarded newer visual effects. Preserve the deployment target unless a justified change is explicitly agreed.
 
@@ -37,7 +37,7 @@ Treat repository claims, screenshots, code, and prior test results as evidence t
 
 ## 3. Product strategy and audiences
 
-Design for two primary situations: someone using Swift UI for everyday tasks, and someone evaluating my work through a portfolio demonstration. The concept lab supports exploration without making ordinary use confusing.
+Design for two primary situations: someone using SwiftOS for everyday tasks, and someone evaluating my work through a portfolio demonstration. The concept lab supports exploration without making ordinary use confusing.
 
 Use three clear experiences within one product:
 
@@ -73,15 +73,15 @@ The default first-release scope is the shell, cohesive branding across all retai
 
 ## 6. Brand exploration and logo brief
 
-Develop an original identity for Swift UI that communicates a deliberate, responsive, personal computing environment. The app should show that I can design a coherent system and build dependable software.
+Develop an original identity for SwiftOS that communicates a deliberate, responsive, personal computing environment. The app should show that I can design a coherent system and build dependable software.
 
 Present three materially different directions using the same real content and representative surfaces. Each direction must include a concise thesis, typography hierarchy, semantic palette in light/dark appearances, icon approach, material treatment, motion character, sample interface copy, and a shell/app example. Structural and interaction differences should support the thesis; changing an accent color alone is not a new direction.
 
 Use the former interface as evidence of functionality, not an obligation to preserve its aesthetic. Do not assume its existing purple, champagne, rounded typography, glass, or icon gradients are binding.
 
-Apply original branding to the product identity, presentation, and deliberately original surfaces. For an embedded app intended to reproduce an existing iOS app, preserve the observed layout, content density, navigation, controls, and interaction conventions. Do not reskin every app into the same Swift UI dashboard or add decorative chrome that makes a faithful reproduction less accurate. Instagram is an example of the fidelity standard, not an instruction to add an Instagram integration to the current catalog.
+Apply original branding to the product identity, presentation, and deliberately original surfaces. For an embedded app intended to reproduce an existing iOS app, preserve the observed layout, content density, navigation, controls, and interaction conventions. Do not reskin every app into the same SwiftOS dashboard or add decorative chrome that makes a faithful reproduction less accurate. Instagram is an example of the fidelity standard, not an instruction to add an Instagram integration to the current catalog.
 
-After a direction is selected, explore an original symbol and wordmark for Swift UI. Assess recognition at small sizes, monochrome use, light/dark backgrounds, app-icon presentation, documentation, and GitHub avatars or social previews. Keep the full product name legible where text is required. Separate the mark, wordmark, and app-icon container so each has a clear purpose.
+After a direction is selected, explore an original symbol and wordmark for SwiftOS. Assess recognition at small sizes, monochrome use, light/dark backgrounds, app-icon presentation, documentation, and GitHub avatars or social previews. Keep the full product name legible where text is required. Separate the mark, wordmark, and app-icon container so each has a clear purpose.
 
 Present logo concepts as concepts until selected. Produce editable vector masters and appropriate raster exports for the approved identity. Explain the construction and usage rules. Avoid inventing personal biography, credentials, testimonials, adoption numbers, or product achievements.
 
@@ -110,7 +110,7 @@ Materials should clarify depth and hierarchy. Motion should explain causality an
 | Transitions | Preserve spatial origin and return path; avoid jumps, frozen input, duplicate sheets, and conflicting animations during rapid input. |
 | Search | Search actual supported local content and apps. Handle empty queries, no matches, clearing, keyboard dismissal, and navigation to results. |
 | Control panels | Every toggle or slider affects the scope it names. Label app-only appearance, volume, or other simulated controls accurately. |
-| Notifications | Separate Swift UI's own activity and sample notifications from claims of access to other apps' notification history. Verify supported notification actions. |
+| Notifications | Separate SwiftOS's own activity and sample notifications from claims of access to other apps' notification history. Verify supported notification actions. |
 | Hardware and Dynamic Island | Respect the actual device safe areas and camera cutout in every shell state. Keep any app-owned activity UI independent of wallpaper customization, and verify compact/expanded layouts and hit targets on iPhone 18 Pro. |
 | Host-app exit handling | Coordinate internal home/switch gestures with supported system-edge deferral, preserving deliberate system exit. Test on physical hardware; hiding a home indicator alone is insufficient evidence. |
 | Customization | Appearance, wallpaper, icon settings, and accessibility preferences persist and update all affected surfaces consistently. |
@@ -145,8 +145,8 @@ Reconcile this table with the actual catalog. It defines expected release behavi
 | Music, Spotify | Reuse existing OAuth code where correct, after verification. Reflect real supported playback/account state. Show when a subscription, account eligibility, or external player is required. |
 | TV, YouTube, Podcasts, Books, News | Use user-provided content, suitable attributed feeds, supported playback, or official handoffs. Every exposed playback and navigation control must have an honest effect. |
 | Translate | Use supported on-device/native options where feasible, with language and OS availability checks. Make optional external processing explicit. |
-| Shortcuts | Implement defined Swift UI actions or supported system handoffs. Do not imply unrestricted automation of other apps. |
-| Store, Tips | The catalog describes actual available Swift UI features; installation/enablement language matches what occurs. Tips explain verified behavior in this release. |
+| Shortcuts | Implement defined SwiftOS actions or supported system handoffs. Do not imply unrestricted automation of other apps. |
+| Store, Tips | The catalog describes actual available SwiftOS features; installation/enablement language matches what occurs. Tips explain verified behavior in this release. |
 | Settings, Connections | Settings affect the named scope and persist. Show actual account, permission, credential, verification, and disconnection states separately. |
 | Compass, Measure, Magnifier | Use the appropriate supported sensor/camera capability where operational. Handle missing hardware, calibration/tracking limitations, permissions, and simulator limitations. |
 | Stocks | Identify source, market context, timestamp, and delayed/cached status where applicable. Keep demonstration values separate from live quotes. |
@@ -166,7 +166,7 @@ Create an integration matrix with provider, read/write actions, official documen
 
 Treat no mandatory recurring cloud cost for the core product as the default budget. Document separate distribution, hosting, provider, or account costs before introducing them. Keep caching and refresh behavior economical. Do not claim polling is real-time synchronization or promise background execution the platform cannot provide.
 
-Normal users should not need to register developer applications or paste API keys to use the core product. Advanced bring-your-own-key tools may remain optional. A development-chat connection or installed connector is not automatically an integration available inside Swift UI.
+Normal users should not need to register developer applications or paste API keys to use the core product. Advanced bring-your-own-key tools may remain optional. A development-chat connection or installed connector is not automatically an integration available inside SwiftOS.
 
 For retained AI functionality, verify model identifiers and request/response formats against current provider documentation and account availability. Explain developer API billing separately from consumer subscriptions. Do not preserve an unverified model default merely because it already appears in source.
 
@@ -192,7 +192,7 @@ Refactor enough to make changes testable and understandable. Do not introduce a 
 
 ## 13. Rebranding and migration
 
-Find all user-facing Indica OS, Indica, and Swift OS references: app display name, welcome content, settings, accessibility labels, permission explanations, exported names, errors, documentation, screenshots, and release metadata. Replace product branding consistently with Swift UI.
+Find all user-facing Indica OS, Indica, and Swift OS references: app display name, welcome content, settings, accessibility labels, permission explanations, exported names, errors, documentation, screenshots, and release metadata. Replace product branding consistently with SwiftOS.
 
 Treat technical identifiers separately. Bundle IDs, persistent keys, Keychain services, URL schemes, OAuth registrations, targets, and project/scheme names may be compatibility contracts. Rename them only with a reason and migration/verification plan. A branded display-name update does not require breaking stored data or registered callbacks.
 
@@ -234,7 +234,7 @@ These completion steps are authorized. Do not stop at a local build or a promise
 
 ## 17. Release notes, portfolio, and distribution
 
-Publish release notes covering: the Swift UI rebrand, user-visible improvements, repaired workflows, supported local/native/provider capabilities, setup and compatibility, changes affecting stored data or callbacks, verification performed, and remaining limitations.
+Publish release notes covering: the SwiftOS rebrand, user-visible improvements, repaired workflows, supported local/native/provider capabilities, setup and compatibility, changes affecting stored data or callbacks, verification performed, and remaining limitations.
 
 Update the README, changelog, release checks, and setup guidance to describe the shipped state. Include fresh screenshots from the release build and a short demonstration recording. Use demonstration content and safe accounts in public assets. Make historical captures distinguishable from current ones.
 
@@ -266,7 +266,7 @@ Impeccable's browser live mode, browser variant generation, and HTML/CSS detecto
 
 ## 20. Reference-driven fidelity and small interaction details
 
-The intended standard is faithful reproduction of the selected iOS or provider app's actual iPhone experience within supported capabilities. Do not approximate a familiar app from memory or substitute a generic dashboard. Keep Swift UI's original product identity while matching the specific app being represented.
+The intended standard is faithful reproduction of the selected iOS or provider app's actual iPhone experience within supported capabilities. Do not approximate a familiar app from memory or substitute a generic dashboard. Keep SwiftOS's original product identity while matching the specific app being represented.
 
 Before implementing a reproduction, identify the reference app, device, iOS version, app version where known, appearance, text size, and representative content. Use current screenshots and interaction recordings from the selected reference; record missing evidence instead of inventing details. Do not mix layouts from unrelated iOS releases. The user mentioned iOS 18 as a possible introduction date for one interaction, not as a confirmed version requirement.
 
@@ -282,7 +282,7 @@ Fix behavior/copy mismatches. For example, a switcher instruction to swipe up on
 
 ## 21. Smoothness and prevention of accidental host-app exits
 
-Distinguish Swift UI's internal home/switcher navigation from the real iOS Home gesture. Internal gestures must work across relevant app screens, scroll views, overlays, and keyboard states; they must not depend on touching a tiny decorative home-indicator view.
+Distinguish SwiftOS's internal home/switcher navigation from the real iOS Home gesture. Internal gestures must work across relevant app screens, scroll views, overlays, and keyboard states; they must not depend on touching a tiny decorative home-indicator view.
 
 Investigate supported system-edge gesture deferral through the real hosting/controller hierarchy, including preferredScreenEdgesDeferringSystemGestures and the appropriate update/child-controller behavior. Apply it narrowly to immersive shell interactions where justified and validate the resulting behavior. A SwiftUI high-priority gesture or hidden home indicator is not a system-exit policy. Apple documents this mechanism in [system-edge gesture coordination](https://developer.apple.com/documentation/uikit/uiviewcontroller/preferredscreenedgesdeferringsystemgestures).
 
@@ -304,7 +304,7 @@ A usable network path, its interface type, internet reachability, signal bars, W
 
 Do not fabricate battery health/cycles, other apps' storage usage, active system settings, or an inventory of installed applications. Investigate the public capability for each requested field. Supported URL-handler checks for specific declared services do not establish a complete installed-app list or account connection; see [canOpenURL](https://developer.apple.com/documentation/uikit/uiapplication/canopenurl(_:)).
 
-Custom Wi-Fi, Bluetooth, cellular, brightness, volume, Focus, and similar controls must affect exactly the scope they claim. If they change only Swift UI's own state, say so. Unsupported global settings should use an appropriate supported handoff or an explicitly labeled concept. A preference changing in memory is not proof of a device-level change.
+Custom Wi-Fi, Bluetooth, cellular, brightness, volume, Focus, and similar controls must affect exactly the scope they claim. If they change only SwiftOS's own state, say so. Unsupported global settings should use an appropriate supported handoff or an explicitly labeled concept. A preference changing in memory is not proof of a device-level change.
 
 Real device values must refresh appropriately after foregrounding and relevant system changes, without wasteful polling. Demonstration mode may use fixed sample values; ordinary operational mode must not quietly fall back to fictional device facts.
 

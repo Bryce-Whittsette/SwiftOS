@@ -1,10 +1,10 @@
-# Swift UI — Native Fidelity, Device Integration, and Independent Review Addendum
+# SwiftOS — Native Fidelity, Device Integration, and Independent Review Addendum
 
 Apply these requirements alongside the master brief. They clarify the user's latest priorities: faithful iOS behavior, small interaction details, continuous smoothness, truthful device information, fewer accidental host-app exits, correct iPhone 18 Pro layout, and independent reevaluation. They supersede any earlier wording that permits a merely iOS-adjacent visual imitation.
 
 ## 20. Reference-driven fidelity and small interaction details
 
-The intended standard is faithful reproduction of the selected iOS or provider app's actual iPhone experience within supported capabilities. Do not approximate a familiar app from memory or substitute a generic dashboard. Keep Swift UI's original product identity while matching the specific app being represented.
+The intended standard is faithful reproduction of the selected iOS or provider app's actual iPhone experience within supported capabilities. Do not approximate a familiar app from memory or substitute a generic dashboard. Keep SwiftOS's original product identity while matching the specific app being represented.
 
 Before implementing a reproduction, identify the reference app, device, iOS version, app version where known, appearance, text size, and representative content. Use current screenshots and interaction recordings from the selected reference; record missing evidence instead of inventing details. Do not mix layouts from unrelated iOS releases. The user mentioned iOS 18 as a possible introduction date for one interaction, not as a confirmed version requirement.
 
@@ -20,7 +20,7 @@ Fix behavior/copy mismatches. For example, a switcher instruction to swipe up on
 
 ## 21. Smoothness and prevention of accidental host-app exits
 
-Distinguish Swift UI's internal home/switcher navigation from the real iOS Home gesture. Internal gestures must work across relevant app screens, scroll views, overlays, and keyboard states; they must not depend on touching a tiny decorative home-indicator view.
+Distinguish SwiftOS's internal home/switcher navigation from the real iOS Home gesture. Internal gestures must work across relevant app screens, scroll views, overlays, and keyboard states; they must not depend on touching a tiny decorative home-indicator view.
 
 Investigate supported system-edge gesture deferral through the real hosting/controller hierarchy, including preferredScreenEdgesDeferringSystemGestures and the appropriate update/child-controller behavior. Apply it narrowly to immersive shell interactions where justified and validate the resulting behavior. A SwiftUI high-priority gesture or hidden home indicator is not a system-exit policy. Apple documents this mechanism in [system-edge gesture coordination](https://developer.apple.com/documentation/uikit/uiviewcontroller/preferredscreenedgesdeferringsystemgestures).
 
@@ -42,7 +42,7 @@ A usable network path, its interface type, internet reachability, signal bars, W
 
 Do not fabricate battery health/cycles, other apps' storage usage, active system settings, or an inventory of installed applications. Investigate the public capability for each requested field. Supported URL-handler checks for specific declared services do not establish a complete installed-app list or account connection; see [canOpenURL](https://developer.apple.com/documentation/uikit/uiapplication/canopenurl(_:)).
 
-Custom Wi-Fi, Bluetooth, cellular, brightness, volume, Focus, and similar controls must affect exactly the scope they claim. If they change only Swift UI's own state, say so. Unsupported global settings should use an appropriate supported handoff or an explicitly labeled concept. A preference changing in memory is not proof of a device-level change.
+Custom Wi-Fi, Bluetooth, cellular, brightness, volume, Focus, and similar controls must affect exactly the scope they claim. If they change only SwiftOS's own state, say so. Unsupported global settings should use an appropriate supported handoff or an explicitly labeled concept. A preference changing in memory is not proof of a device-level change.
 
 Real device values must refresh appropriately after foregrounding and relevant system changes, without wasteful polling. Demonstration mode may use fixed sample values; ordinary operational mode must not quietly fall back to fictional device facts.
 

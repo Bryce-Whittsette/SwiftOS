@@ -1,12 +1,12 @@
-# Swift UI
+# SwiftOS
 
-[Read the wiki](https://github.com/Bryce-Whittsette/indica-os/wiki) for setup, app guides, connections, data storage, development, and troubleshooting.
+[Read the wiki](https://github.com/Bryce-Whittsette/SwiftOS/wiki) for setup, app guides, connections, data storage, development, and troubleshooting.
 
 *Formerly Indica OS.* A native iPhone app that hosts a complete phone-interface environment: lock screen, launcher, search, app switching, notification and control panels, settings, and 49 embedded apps.
 
-Swift UI runs inside an ordinary iOS application. It does not replace the operating system. Some apps store your data locally, some connect to external services, and others are concept demos that use sample data. Concept demos are labeled **Concept demo · sample data** on screen, and [docs/audit/app-inventory.md](docs/audit/app-inventory.md) lists the status of every app.
+SwiftOS runs inside an ordinary iOS application. It does not replace the operating system. Some apps store your data locally, some connect to external services, and others are concept demos that use sample data. Concept demos are labeled **Concept demo · sample data** on screen, and [docs/audit/app-inventory.md](docs/audit/app-inventory.md) lists the status of every app.
 
-The visual redesign has not started yet, so the current look is the earlier prototype's, including the old boot mark. The app's name and copy now say Swift UI; the project, bundle ID and callback keep their `IndicaOS` names for compatibility. See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
+The visual redesign has not started yet, so the current look is the earlier prototype's, including the old boot mark. The current source build still displays its earlier name, Swift UI. The Xcode project, bundle ID and callback keep their `IndicaOS` identifiers for compatibility. See [CHANGELOG.md](CHANGELOG.md) for what changed in each release.
 
 <p>
   <img src="docs/images/v0.2.0/lock.png" alt="Lock screen with the time, three widgets and two notifications, beside the real camera cutout" width="200" />

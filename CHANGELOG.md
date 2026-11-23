@@ -2,6 +2,9 @@
 
 ## Unreleased
 
+### Changed
+- The GitHub project is now named **SwiftOS**, formerly Indica OS. Earlier builds may display their original names.
+
 ### Added
 - Published a GitHub wiki with setup instructions, app and navigation guides, connection setup, storage and privacy details, a development guide, and troubleshooting.
 

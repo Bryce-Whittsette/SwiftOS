@@ -10,19 +10,19 @@ ios
 
 ## Users
 
-- **Everyday user:** someone using Swift UI on an iPhone for ordinary tasks (notes, reminders, calendar, clock, calculator, journal, files, browsing) who expects predictable navigation and optional connections.
+- **Everyday user:** someone using SwiftOS on an iPhone for ordinary tasks (notes, reminders, calendar, clock, calculator, journal, files, browsing) who expects predictable navigation and optional connections.
 - **Portfolio evaluator:** someone judging the owner's design and engineering work through a guided demonstration. A strong evaluation journey: understand the product, explore the launcher, open an app, complete a real task, switch apps and return without losing work, inspect a connection or native integration, then discover the design story.
 - **The owner, as concept lab:** a place to explore phone-interface ideas without making everyday use confusing.
 
 ## Product Purpose
 
-Swift UI is a native iPhone app that hosts a complete phone-interface environment: lock concept, launcher, dock, app switching, notification and control panels, search, settings, and 49 embedded apps. It should be useful at minimal cost and demonstrate that the owner can design a coherent system and build dependable software.
+SwiftOS is a native iPhone app that hosts a complete phone-interface environment: lock concept, launcher, dock, app switching, notification and control panels, search, settings, and 49 embedded apps. It should be useful at minimal cost and demonstrate that the owner can design a coherent system and build dependable software.
 
 Success: agreed functional scenarios pass, every catalog entry carries an accurate status, public branding is consistent, persistence and migration hold, accessibility and recovery states are verified, CI passes, documentation matches behavior, and a versioned GitHub release ships from the verified commit.
 
 ## Positioning
 
-A full, faithful phone environment inside one ordinary iOS app, with an original Swift UI identity on the product's own surfaces. It is not a vaguely iOS-inspired imitation: embedded reproductions match the reference app's real layout, density, navigation and small interactions, and every surface tells the truth about what is working, connected, sample, or concept.
+A full, faithful phone environment inside one ordinary iOS app, with an original SwiftOS identity on the product's own surfaces. It is not a vaguely iOS-inspired imitation: embedded reproductions match the reference app's real layout, density, navigation and small interactions, and every surface tells the truth about what is working, connected, sample, or concept.
 
 ## Operating Context
 
@@ -48,7 +48,7 @@ Experimental and sample data stay separate from personal data. The app runs insi
 
 ## Brand Commitments
 
-- Product name: **Swift UI**, with the space. "SwiftUI" means Apple's framework. Formerly Indica OS, briefly Swift OS. Settled; not to be reopened.
+- Product name: **SwiftOS**, formerly Indica OS. SwiftUI is Apple's framework.
 - Full branding overhaul: identity, interface, icons, motion, copy, onboarding, documentation, GitHub presentation.
 - The former look (purple, champagne, rounded type, glass, icon gradients) is evidence of function, not a binding aesthetic.
 - Brand direction is the owner's choice from three materially different presented directions; logo exploration follows that selection.
@@ -56,7 +56,7 @@ Experimental and sample data stay separate from personal data. The app runs insi
 
 ## Evidence on Hand
 
-- Repository: https://github.com/Bryce-Whittsette/indica-os, two "Initial release" commits, no tags or releases, one CI workflow (`.github/workflows/build.yml`: calculator checks plus unsigned simulator build; last run passed 2026-09-10).
+- Repository: https://github.com/Bryce-Whittsette/SwiftOS, two "Initial release" commits, no tags or releases, one CI workflow (`.github/workflows/build.yml`: calculator checks plus unsigned simulator build; last run passed 2026-09-10).
 - Baseline: on 2026-11-03 the Debug build succeeded with Xcode 27.2 and ran on the iPhone 18 Pro simulator (iOS 27.2). Lock and home screens were captured; no other surfaces verified yet.
 - `docs/images/home.png` is a historical capture, not current evidence.
 - Spotify OAuth and developer AI request code exist but have not been exercised against live accounts.
@@ -65,7 +65,7 @@ Experimental and sample data stay separate from personal data. The app runs insi
 ## Product Principles
 
 1. **Truth over theater.** Every status, control, notification and device value reflects what actually happened or is labeled as sample or concept.
-2. **Faithful where reproducing, original where owning.** Match the reference app's real behavior; express the Swift UI brand on its own surfaces.
+2. **Faithful where reproducing, original where owning.** Match the reference app's real behavior; express the SwiftOS brand on its own surfaces.
 3. **Useful for free.** Local and native capabilities first, official handoffs next, optional provider connections last.
 4. **Work survives movement.** Drafts and state persist across app switching, relaunch and interruption.
 5. **Evidence before claims.** A source parse, a build, a simulator check, a device test and a live provider test are different claims, and are reported as such.
